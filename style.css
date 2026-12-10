@@ -193,29 +193,26 @@ ul, ol { margin: 0; padding: 0; }
 }
 
 .demo-badge {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
+  display: block;
   margin: 0 0 20px;
-  padding: 8px 14px 8px 12px;
+  padding: 10px 16px;
+  max-width: 46ch;
   border: 1px solid rgba(61, 220, 151, 0.34);
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   background: var(--accent-dim);
   color: var(--muted);
   font-size: 0.82rem;
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 .demo-tag {
+  display: block;
+  margin-bottom: 2px;
   font-family: var(--mono);
   font-size: 0.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent);
-  padding-right: 10px;
-  border-right: 1px solid rgba(61, 220, 151, 0.34);
-  white-space: nowrap;
 }
 
 .hero h1 {
