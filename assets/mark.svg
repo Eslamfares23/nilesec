@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="NileSec shield mark">
+  <defs>
+    <linearGradient id="ns-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3ddc97"/>
+      <stop offset="1" stop-color="#1d8f66"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 3.2 34 8.4v10.9c0 8.9-5.9 15.4-14 17.9-8.1-2.5-14-9-14-17.9V8.4Z"
+        fill="url(#ns-g)" fill-opacity="0.14" stroke="url(#ns-g)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M13.6 20.4l4.3 4.3 8.5-9.2" fill="none" stroke="#3df0a5" stroke-width="2.6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

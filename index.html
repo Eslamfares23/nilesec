@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NileSec — Security engineering for Egyptian enterprises</title>
+<meta name="description" content="NileSec is a Cairo-based security engineering firm. Penetration testing, cloud hardening, 24/7 detection and incident response for banks, fintechs and public institutions.">
+<meta name="theme-color" content="#070a10">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="NileSec home">
+      <img src="assets/mark.svg" alt="NileSec shield" width="34" height="34">
+      <span>NileSec</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#coverage">Coverage</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#briefings">Briefings</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-sm" href="#contact">Request an assessment</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Cairo · Alexandria · Remote</p>
+        <h1>Find the breach before someone else does.</h1>
+        <p class="lead">NileSec is a security engineering firm working with Egyptian banks, fintechs and public institutions. We test the systems you run, harden the ones you are about to ship, and stay on the line when something breaks at three in the morning.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Request an assessment</a>
+          <a class="btn btn-ghost" href="#approach">How we work</a>
+        </div>
+        <dl class="stats">
+          <div><dt>148</dt><dd>assessments delivered since 2019</dd></div>
+          <div><dt>11 min</dt><dd>median critical alert triage</dd></div>
+          <div><dt>24/7</dt><dd>SOC coverage from Cairo</dd></div>
+          <div><dt>0</dt><dd>critical findings left open at handover</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/soc.jpg" alt="Analysts watching network dashboards during shift handover in the NileSec operations centre" width="1600" height="1066">
+        <figcaption>NileSec operations centre, Garden City — shift handover, 06:00 EET.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>Four practices, one engagement lead.</h2>
+        <p class="section-sub">Every engagement is run by a named lead who stays from scoping to retest. No handoffs to an anonymous delivery centre, and no finding you cannot reproduce.</p>
+      </header>
+      <div class="cards">
+        <article class="card">
+          <h3>Offensive security</h3>
+          <p>Manual testing by people who have broken into these systems for a living.</p>
+          <ul>
+            <li>Web and API penetration testing
+              <ul>
+                <li>Authenticated and multi-tenant testing</li>
+                <li>Authorisation and business-logic abuse</li>
+              </ul>
+            </li>
+            <li>Mobile application testing (iOS, Android)</li>
+            <li>Phishing simulation and social engineering</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Defensive engineering</h3>
+          <p>We build the controls, not just the slide that recommends them.</p>
+          <ul>
+            <li>Cloud configuration review
+              <ul>
+                <li>AWS, Azure and Oracle Cloud landing zones</li>
+                <li>Identity, role and key management design</li>
+              </ul>
+            </li>
+            <li>Hardening baselines for servers and containers</li>
+            <li>Network segmentation and remote-access design</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Detection and response</h3>
+          <p>Someone watching, with the authority to act before the damage spreads.</p>
+          <ul>
+            <li>24/7 monitoring from our Cairo SOC
+              <ul>
+                <li>Endpoint, identity and cloud log coverage</li>
+                <li>Detection rules written for your environment</li>
+              </ul>
+            </li>
+            <li>Incident response retainer with a two-hour callout</li>
+            <li>Threat hunting and tabletop exercises</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Governance and compliance</h3>
+          <p>The paperwork that survives an audit, written by people who did the technical work.</p>
+          <ul>
+            <li>ISO/IEC 27001 readiness and gap assessment</li>
+            <li>PCI DSS scoping and evidence packs</li>
+            <li>Security awareness programmes
+              <ul>
+                <li>Role-based training for finance and HR</li>
+                <li>Quarterly phishing reporting metrics</li>
+              </ul>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="approach">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Approach</p>
+        <h2>Four phases, and a written exit at each one.</h2>
+      </header>
+      <ol class="phases" type="I">
+        <li>
+          <h3>Discovery</h3>
+          <p>Two weeks of scoping before anyone touches a keyboard. We map what you actually run, who owns it and what would hurt most if it stopped.</p>
+          <ol type="a">
+            <li>Asset and data-flow inventory</li>
+            <li>Threat model agreed with your engineering leads</li>
+            <li>Rules of engagement signed by both sides</li>
+          </ol>
+        </li>
+        <li>
+          <h3>Assessment</h3>
+          <p>Testing happens in a window you choose, with a named lead on call and a shared channel for anything critical found on the way.</p>
+          <ol type="a">
+            <li>Manual testing against OWASP ASVS 4.0</li>
+            <li>Cloud and identity configuration review</li>
+            <li>Daily critical-only updates, no waiting for the report</li>
+          </ol>
+        </li>
+        <li>
+          <h3>Remediation support</h3>
+          <p>Your team fixes; we sit with them. Findings come with reproduction steps, affected versions and a fix we can defend in review.</p>
+          <ol type="a">
+            <li>Severity ranked against CVSS 4.0 and business impact</li>
+            <li>Engineer-to-engineer working sessions</li>
+            <li>Patch verification as fixes land</li>
+          </ol>
+        </li>
+        <li>
+          <h3>Verification</h3>
+          <p>Nothing closes on a screenshot. Every finding is retested, and the retest result is attached to the original issue.</p>
+          <ol type="a">
+            <li>Retest of every high and critical finding</li>
+            <li>Executive summary in Arabic and English</li>
+            <li>Twelve-month regression retest included</li>
+          </ol>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="coverage">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Coverage</p>
+        <h2>What each retainer includes.</h2>
+        <p class="section-sub">Retainers run for twelve months and are quoted after scoping. The table below is what our current clients hold, not a menu of one-off reports.</p>
+      </header>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Table 1 — Coverage by retainer tier, 2026 pricing basis</caption>
+          <colgroup>
+            <col class="col-service">
+            <col span="3">
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col">Service line</th>
+              <th scope="col" colspan="3">Retainer tier</th>
+            </tr>
+            <tr class="sub-head">
+              <th scope="col"><span class="visually-hidden">Service line</span></th>
+              <th scope="col">Essential</th>
+              <th scope="col">Advanced</th>
+              <th scope="col">Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="rowgroup" rowspan="3">Offensive security</th>
+              <td>Annual penetration test</td>
+              <td>Quarterly</td>
+              <td>Continuous, rolling scope</td>
+            </tr>
+            <tr>
+              <td>Mobile application testing</td>
+              <td>One platform</td>
+              <td>iOS and Android</td>
+            </tr>
+            <tr>
+              <td>Phishing simulation</td>
+              <td>—</td>
+              <td>Monthly</td>
+            </tr>
+            <tr>
+              <th scope="rowgroup" rowspan="3">Detection and response</th>
+              <td>SOC monitoring hours</td>
+              <td>Business hours</td>
+              <td>24/7</td>
+            </tr>
+            <tr>
+              <td>Incident response callout</td>
+              <td>Next business day</td>
+              <td>Two hours</td>
+            </tr>
+            <tr>
+              <td>Tabletop exercise</td>
+              <td>Annual</td>
+              <td>Quarterly</td>
+            </tr>
+            <tr>
+              <th scope="rowgroup" rowspan="2">Governance</th>
+              <td>ISO/IEC 27001 readiness</td>
+              <td>Gap assessment</td>
+              <td>Full certification support</td>
+            </tr>
+            <tr>
+              <td>Executive reporting</td>
+              <td>Annual</td>
+              <td>Monthly board pack</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Table 2 — Response commitments by severity</caption>
+          <thead>
+            <tr>
+              <th scope="col">Severity</th>
+              <th scope="col">Essential</th>
+              <th scope="col">Advanced</th>
+              <th scope="col">Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Critical</th><td>4 hours</td><td>1 hour</td><td>15 minutes</td></tr>
+            <tr><th scope="row">High</th><td>1 business day</td><td>4 hours</td><td>1 hour</td></tr>
+            <tr><th scope="row">Medium</th><td>3 business days</td><td>1 business day</td><td>4 hours</td></tr>
+            <tr><th scope="row">Low</th><td>5 business days</td><td>3 business days</td><td>1 business day</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="team">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Team</p>
+        <h2>Who you will actually work with.</h2>
+      </header>
+      <div class="team">
+        <article class="member">
+          <p class="monogram" aria-hidden="true">NE</p>
+          <h3>Nour El-Sayed</h3>
+          <p class="role">Managing partner · OSCP, CISSP</p>
+          <p>Leads offensive engagements. Nine years testing banking and telecom systems in Cairo and the Gulf, and the person who signs every report we ship.</p>
+          <ul class="tags"><li>Web and API</li><li>Banking</li></ul>
+        </article>
+        <article class="member">
+          <p class="monogram" aria-hidden="true">OK</p>
+          <h3>Omar Khalil</h3>
+          <p class="role">Head of detection engineering</p>
+          <p>Built two security operations centres from scratch. Writes detections as code and measures them against real incidents, not vendor demos.</p>
+          <ul class="tags"><li>Detection</li><li>IR</li></ul>
+        </article>
+        <article class="member">
+          <p class="monogram" aria-hidden="true">SR</p>
+          <h3>Salma Rashad</h3>
+          <p class="role">Cloud security lead · AWS Security Specialty</p>
+          <p>Landing zones, identity design and container hardening for teams moving off on-premise estates without a security hire of their own.</p>
+          <ul class="tags"><li>Cloud</li><li>Identity</li></ul>
+        </article>
+        <article class="member">
+          <p class="monogram" aria-hidden="true">YA</p>
+          <h3>Youssef Amin</h3>
+          <p class="role">Governance lead · ISO 27001 Lead Auditor</p>
+          <p>Runs audit readiness for regulated clients, and translates what engineers actually built into evidence an auditor will accept.</p>
+          <ul class="tags"><li>ISO 27001</li><li>PCI DSS</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="briefings">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Briefings</p>
+        <h2>Threat notes from the SOC.</h2>
+        <p class="section-sub">Short recordings our analysts publish when a campaign starts moving through Egyptian organisations. Each note runs under a minute and plays from its own button.</p>
+      </header>
+
+      <div class="media-grid">
+        <div class="notes">
+          <article class="note">
+            <h3>Note 12 — The invoice that was not an invoice</h3>
+            <p>A supplier's bank details changed by one digit. Fourteen thousand dollars left before anyone called to confirm.</p>
+            <audio controls preload="metadata">
+              <source src="assets/threat-note-12.mp3" type="audio/mpeg">
+              Your browser does not support the audio element. <a href="assets/threat-note-12.mp3">Download the recording</a>.
+            </audio>
+          </article>
+          <article class="note">
+            <h3>Note 11 — Push notifications at 2 a.m.</h3>
+            <p>MFA fatigue, and why an approval prompt that arrives six times is a signal, not a nuisance.</p>
+            <audio controls preload="metadata">
+              <source src="assets/threat-note-11.mp3" type="audio/mpeg">
+              Your browser does not support the audio element. <a href="assets/threat-note-11.mp3">Download the recording</a>.
+            </audio>
+          </article>
+          <article class="note">
+            <h3>Note 10 — A shared spreadsheet that asked for a password</h3>
+            <p>The document was real. The login page in front of it was not.</p>
+            <audio controls preload="metadata">
+              <source src="assets/threat-note-10.mp3" type="audio/mpeg">
+              Your browser does not support the audio element. <a href="assets/threat-note-10.mp3">Download the recording</a>.
+            </audio>
+          </article>
+        </div>
+
+        <figure class="video-figure">
+          <video controls preload="metadata" width="960" height="540" poster="assets/video-poster.jpg">
+            <source src="assets/alert-to-containment.mp4" type="video/mp4">
+            Your browser does not support the video element. <a href="assets/alert-to-containment.mp4">Download the clip</a>.
+          </video>
+          <figcaption>How an alert becomes a blocked attack — 57 seconds, narrated by our detection team.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Tell us what keeps you up.</h2>
+        <p class="section-sub">Most engagements start with a one-hour call and a scoping document. If you are in the middle of an incident, use the response line and skip the form.</p>
+        <ul class="contact-list">
+          <li><span>Incident response line</span><a href="tel:+20224618800">+20 2 2461 8800</a></li>
+          <li><span>General enquiries</span><a href="mailto:hello@nilesec.example">hello@nilesec.example</a></li>
+          <li><span>Office</span>Nile Corniche Tower, 21st floor, Garden City, Cairo</li>
+          <li><span>Hours</span>Sunday to Thursday, 09:00–18:00 EET. Response line staffed 24/7.</li>
+        </ul>
+      </div>
+      <form class="form" action="mailto:hello@nilesec.example" method="post" enctype="text/plain">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Work email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="company">Organisation</label>
+          <input id="company" name="company" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="service">What do you need?</label>
+          <select id="service" name="service">
+            <option>Penetration test</option>
+            <option>Cloud and identity review</option>
+            <option>SOC monitoring</option>
+            <option>Incident response</option>
+            <option>ISO 27001 readiness</option>
+          </select>
+        </div>
+        <div class="field field-full">
+          <label for="message">Brief</label>
+          <textarea id="message" name="message" rows="5" placeholder="What you run, how many people, and when you need the work done."></textarea>
+        </div>
+        <button class="btn" type="submit">Request an assessment</button>
+        <p class="form-note">This is a static demonstration site. The form opens your mail client and does not send anything on its own.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="references">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">References</p>
+        <h2>The standards we test against.</h2>
+      </header>
+      <ul class="references">
+        <li><a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener noreferrer">OWASP Top 10</a><span>The web application risk baseline used in every assessment.</span></li>
+        <li><a href="https://attack.mitre.org/" target="_blank" rel="noopener noreferrer">MITRE ATT&amp;CK</a><span>Adversary techniques we map detections and hunts against.</span></li>
+        <li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework 2.0</a><span>The structure behind our governance work.</span></li>
+        <li><a href="https://www.first.org/cvss/" target="_blank" rel="noopener noreferrer">CVSS v4.0</a><span>How findings are scored, then adjusted for business impact.</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="#top" aria-label="NileSec home">
+        <img src="assets/mark.svg" alt="NileSec shield" width="30" height="30">
+        <span>NileSec</span>
+      </a>
+      <p class="footer-note">Security engineering for banks, fintechs and public institutions. Cairo, Egypt.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#coverage">Coverage</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="footer-legal">
+      <p>© 2026 NileSec. All rights reserved.</p>
+      <p>NileSec is a fictional company built as a front-end portfolio project. Names, clients and figures are illustrative.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
