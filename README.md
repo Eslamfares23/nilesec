@@ -21,7 +21,7 @@ briefings (audio notes and a narrated video), contact form, plus a references bl
 - Media: three narrated threat notes as separate `<audio>` players and one `<video>` with a
   poster frame, all self-hosted in `assets/`.
 - Forms: a contact form with labels, a select and a textarea.
-- Links: in-page anchors, `mailto:`, `tel:`, and external reference links opened with
+- Links: in-page anchors, `mailto:`, and external reference links opened with
   `target="_blank" rel="noopener noreferrer"`.
 - CSS: custom properties for the palette, a two-column grid that collapses on small
   screens, sticky header with blur, focus states on every input, print-safe defaults.
@@ -40,6 +40,7 @@ assets/video-poster.jpg     poster frame for the video
 
 ## Notes
 
-NileSec is a fictional company created for a front-end portfolio. Names, figures and
-clients are illustrative. The contact form opens the visitor's mail client; nothing is
-submitted to a server.
+NileSec is a fictional company created for a front-end portfolio. A portfolio-demo label
+sits above the hero heading, and the performance figures and coverage tables are marked as
+illustrative. Names, figures and clients are illustrative. The contact form opens the
+visitor's mail client; nothing is submitted to a server.
